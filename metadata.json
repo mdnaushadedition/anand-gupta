@@ -1,0 +1,6 @@
+{
+  "name": "Anand Photography",
+  "description": "Luxury wedding, pre-wedding, birthday, and 4K cinematic photography portfolio and booking studio by Anand Photography (Naushad Edition).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,231 @@
+Fully fuctional website banani hai ak large website 
+
+IMPORTANT DEVELOPMENT & CODE STRUCTURE RULES (MUST FOLLOW):
+1.	Pure HTML Content & Media: Add all images (<img>), videos (<video> / <iframe>), headings, text, and captions directly inside the HTML file—do NOT dynamically inject text, captions, image arrays, or video URLs via JavaScript. This allows me to easily edit any photo, video link, or text directly in HTML.
+2.	JavaScript Strictly for Animations & Interactions Only: Use clean Vanilla JavaScript only to control animations (such as the typewriter effect, running wheel orbit, scroll-reveal triggers, lightbox modal open/close, and interactive category filters/WhatsApp redirect logic).
+3.	Detailed Educational Comments Everywhere:
+o	Whenever a new section starts or ends, write a clear, prominent section separator comment in HTML, CSS, and JS (e.g., <!-- ==================== START: HERO SECTION ==================== --> and <!-- ==================== END: HERO SECTION ==================== -->).
+o	Whenever a special animation, keyframe, hover glow, or JavaScript event/function runs, add a clear, easy-to-understand comment explaining what that code does and how it works (e.g., /* Running wheel 360-degree orbit animation */ or // Typewriter animation: types and deletes words one by one) so I can read the code and learn from it easily.
+4.	Clean File Separation: Organize the code cleanly into well-commented index.html, style.css, and script.js (or clearly separated <style> and <script> blocks) with beginner-friendly formatting.
+
+Navbar__ 
+    Create a modern, responsive, and luxury glassmorphism navigation bar with an interactive Day/Night (Light/Dark) theme switcher for a professional photography website named "Anand Photography" using HTML, CSS, and Vanilla JavaScript.
+1. Design & Visual Style (Glassmorphism):
+•	Navbar Container: A floating pill-shaped or full-width sticky navbar at the top with a frosted glass effect (backdrop-filter: blur(18px)), adaptive semi-transparent tint (frosted dark tint in Dark Mode, luminous milky glass in Light Mode), a subtle 1px glowing border, and soft ambient shadow.
+•	Brand Name: On the left side, display "Anand Photography" in an elegant luxury serif font (like Playfair Display or Cinzel) with subtle letter spacing and a minimalist camera aperture icon.
+•	Navigation Items: Cleanly spaced links: 
+o	Home
+o	Latest
+o	Birthday
+o	Wedding
+o	Book Now
+o	Contact us
+o	And dark and lite mode button 
+2. Liquid Navigation Animation:
+•	Morphing Liquid Indicator: A smooth, organic liquid-like glass pill background that glides, stretches, and morphs (elastic cubic-bezier physics) behind the nav links on hover and active click.
+•	Refraction Glow: Give the liquid pill a subtle glossy specular highlight so it looks like a moving drop of liquid/mercury inside frosted glass.
+3. Cinematic Sun & Moon Theme Transition (Dark/Light Mode):
+•	Theme Toggle Button: Place a sleek glassmorphic Day/Night toggle button on the right side of the navbar.
+•	Screen-Wide Sun & Moon Arc/Left-to-Right Animation: 
+o	When switching from Dark Mode to Light Mode, animate a glowing golden Sun smoothly sweeping across the screen from left to right (along a gentle celestial arc or horizontal glide) while the Moon exits, smoothly transitioning the entire page background, glassmorphism tint, borders, and typography to a bright, airy Light Mode palette.
+o	When switching from Light Mode to Dark Mode, animate a luminous crescent Moon (with subtle stars/glow) sweeping across the screen from left to right as the Sun sets, smoothly morphing the UI back into a rich, moody Dark Mode photography theme.
+•	Smooth Color Interpolation: Use CSS custom properties (--bg-color, --glass-bg, --text-color, --accent-color) with 0.8s smooth transitions synchronized with the Sun/Moon sweep.
+4. Responsiveness & Demo Preview:
+•	Include a full-screen sample hero section behind the navbar (showing placeholder photography showcase cards/text) so the glassmorphism blur, liquid hover pill, and left-to-right Sun/Moon theme transition can be clearly seen in action.
+•	Collapse nav links into a sleek glassmorphic mobile drawer on smaller screens.
+•	Provide clean, single-file ready-to-run HTML, CSS, and JS code with smooth 60fps animations.
+•	
+
+
+Home section-
+    Create a modern, dark-themed luxury Hero / Home section for a photography portfolio website ("Anand  Photography") with a dark espresso/black background (#120e0a) and warm gold/amber accents (#d4a348).
+Layout & Structure (2-Column Split):
+1.	Left Side (Text & Info):
+o	Top pill badge: "Naushad edition" with a subtle gold border.
+o	Main Heading (Typewriter Animation): Display "Anand " in bold white on the first line. Below it, in bold gold (#d4a348), add a continuous Typewriter animation (typing and deleting loop with a blinking cursor) cycling through words like: "Photography", "Videography", "Cinematography", "Visual Arts".
+o	Entrance Animation: When the website loads, all left-side elements (badge, heading, subtext, buttons, and stats) should smoothly fade-in and slide up one by one (staggered entrance animation).
+o	Subtext: "Capturing light, emotion and fleeting moments — turning ordinary frames into timeless stories."
+o	Two CTA buttons side-by-side: Primary solid gold pill button "Explore Work" and secondary dark outline pill button "Book a Shoot".
+o	Bottom Stats Row: 2000+ PHOTOS, 6+ CATEGORIES, 50+ CLIENTS in gold numbers with grey labels.
+2.	Right Side (Circular Photo & Rotating Wheel Tags):
+o	Centerpiece: A large circular profile/portfolio photo framed with a glowing gold border.
+o	Rotating Orbit / Running Wheel Animation: Around the circular photo, create two subtle thin concentric circular dashed/dotted orbit rings.
+o	Place floating dark pill badges with gold icons/text along this outer circle path: "Cinematic 4K Video", "Wedding Shoot", "Pre-Wedding Shoot", "Haldi", "Reception", "Birthday", and "Anniversary".
+o	Wheel Motion: Animate these badges so they continuously revolve around the central photo like a smooth running Ferris wheel / orbit (360-degree infinite rotation), while keeping each individual badge upright/readable (counter-rotating) so the text never turns upside down. Pause the rotation smoothly on hover.
+Tech & Responsiveness:
+•	Use clean HTML, CSS (keyframes), and JavaScript  so all animations run smoothly at 60fps and adapt properly to mobile screens.
+
+
+Latest section – 
+Create a dark-themed luxury "Latest" section for the photography portfolio website, matching the dark espresso/black background (#120e0a) and warm gold/amber accents (#d4a348) of the Hero section.
+1. Section Title Bar:
+•	Top centered/left header featuring a subtle gold pill badge ("RECENT WORK") and a bold title "Latest" in white with a warm gold accent underline.
+2. Featured Video & Details Split Row:
+•	Left Column (Video Player & YouTube Hover Card):
+o	Embed a sleek 16:9 featured 4K video showcase frame with a gold border (16px rounded corners).
+o	Directly below the video, place a stylish YouTube channel link button/bar with the official YouTube red/gold icon.
+o	Interactive Hover Preview Card: When hovering over this YouTube link, smoothly pop up an interactive floating tooltip/preview card displaying the YouTube logo, channel name "Anand Edition", and channel details (e.g., "4K Cinematic Wedding Films, Pre-Weddings & Visual Storytelling • Subscribe for Latest Edits").
+•	Right Column (Video Info & 200-Word Caption):
+o	Video Title in bold white/gold (e.g., "Cinematic 4K Wedding Highlight Film").
+o	Metadata Badges: Clean pill badges showing Video Quality ("4K Ultra HD 60fps"), Likes count (e.g., "12.5K Likes"), and Views count (e.g., "85K Views").
+o	Detailed Caption (~200 words): Write an engaging, storytelling description of around 200 words highlighting the shoot's emotion, lighting, color grading, and cinematic 4K production quality.
+3. Staggered Polaroid Photo Collage Grid (Matching Reference Layout):
+•	Below the video row, create a 4-photo staggered/zig-zag overlapping Polaroid-style frame layout (top-right, mid-left, mid-right, bottom-left) with thick dark/gold-accented Polaroid borders and subtle aesthetic ribbon/floral accents. 
+latest section.jpg
+•	Photo Titles: At the bottom border of each Polaroid frame, display a clean, centered title for that specific photo (e.g., "Royal Wedding", "Pre-Wedding Magic", "Haldi Celebrations", "Grand Reception").
+•	Idle & Hover Animations:
+o	Subtle Continuous Shake/Float: Give all 4 photo frames a very gentle, continuous subtle wiggle/shake animation (±1deg slow oscillation) so they feel alive.
+o	Hover Effect: When hovering over any photo frame, pause its shake, smoothly increase its size by 10% (transform: scale(1.10)), bring it to the front (z-index), and trigger a continuous rotating/flowing multi-color & gold light border animation around that frame.
+4. Bottom Welcome & Call-to-Action Paragraph:
+•	Below the photo gallery, display a centered, well-spaced closing paragraph in soft cream/white text with gold highlights:
+"Welcome to Vision Studio, where we turn your special moments into timeless memories. Browse our latest photography and cinematic video gallery to experience our storytelling style, creative vision, and high-quality editing. Whether it’s a grand wedding, pre-wedding shoot, maternity session, birthday, or corporate event, our dedicated team captures every emotion with perfection and modern equipment. We believe every frame tells a unique story, and we are passionate about making yours unforgettable. Loved what you saw in our recent work? Book your dates with us today! Contact us now for customized packages and let’s create magic together."
+•	Make "Book your dates with us today!" a bold, glowing gold interactive link (#book-now) that smoothly scrolls down to the Booking/Contact section on click.
+Technical Requirements:
+•	Ensure smooth 60fps CSS keyframe animations, responsive stacking on mobile devices, and clean, well-structured HTML/CSS/JS (or React + Tailwind CSS).
+
+
+Birthday event ---
+Create a dark-themed luxury "Birthday Event" section for the photography portfolio website ("Mismaul Photography" / "Vision Studio"), matching the dark espresso/black background (#120e0a) and warm gold/amber accents (#d4a348) of the Hero section.
+1. Section Title Bar:
+•	Top header featuring a subtle gold pill badge ("CELEBRATIONS & MILESTONES") and a bold title "Birthday Event" in white and warm gold (#d4a348) with a sleek gold underline bar.
+2. Featured Birthday Video & Festive Caption Row (2-Column Split):
+•	Left Column (Video Player & YouTube Hover Card):
+o	Embed a 16:9 featured 4K birthday celebration video player with rounded corners (16px) and a glowing gold border.
+o	Directly below the video, place a clean YouTube channel link button with the official YouTube logo.
+o	Interactive Hover Card: When hovering over the YouTube link, smoothly reveal a floating preview card displaying the YouTube icon, channel name "Anand Edition", and channel description (e.g., "4K Cinematic Birthday Films, Grand Celebrations & Creative Storytelling • Subscribe for Latest Videos").
+•	Right Column (Video Info & 100-Word Caption with Birthday Background Illustrations):
+o	Video Title in bold white/gold (e.g., "Grand Birthday Bash — Cinematic 4K Highlights").
+o	Metadata Pills: Display badges for Video Quality ("4K Ultra HD"), Likes count (e.g., "9.4K Likes"), and Views count (e.g., "62K Views").
+o	Caption Card (~100 Words) with Festive Watermark Background: Place a ~100-word engaging birthday shoot caption inside a dark translucent card (backdrop-filter: blur(8px)). Behind the text inside this card's background, add subtle, low-opacity (10%–15%) decorative gold/line-art illustrations of birthday elements—a tiered birthday cake, party caps, balloons, confetti, and party spray/sparklers—so the text remains crisp and readable while giving a festive birthday vibe.
+3. Scrapbook-Style Birthday Photo Collage Gallery (Matching Reference Layout):
+•	Below the video row, build an aesthetic scrapbook-style framed collage gallery with a dark-gold luxury border (adapting the uploaded reference layout to fit the website's dark-and-gold palette):
+o	Left Column of Collage: Top-left mini calendar block showing the celebration month/date with a small gold heart highlight on the birthday date, a warm cursive birthday note/wish block underneath, and a horizontal group portrait photo at the bottom-left. 
+birthday section.jpg
+o	Center Column of Collage: Three vertically stacked square/portrait candid birthday photos accented at the top with a subtle gold rose/floral icon and at the bottom with a golden crown icon. 
+birthday section.jpg
+o	Right Column of Collage: Top-right aesthetic hanging quote/tag badges with a delicate butterfly accent, two side-by-side candid celebration photos in the middle, and a wide party-moment photo at the bottom-right. 
+birthday section.jpg
+o	Bottom Footer Strip inside Collage: Centered cursive gold script reading "Happy Birthday — Cherishing Every Smile" flanked by subtle rose bouquet accents on both corners. 
+birthday section.jpg
+o	Hover & Lightbox: Hovering over any photo in the collage gently lifts and zooms the frame (scale(1.05)) with a soft gold glow; clicking opens a fullscreen lightbox viewer.
+4. Bottom Studio Closing Text & CTA:
+•	Below the collage gallery, add a centered closing paragraph about the studio in soft cream text with gold highlights:
+"At Vision Studio (Mismaul Photography), we believe every birthday is a milestone worth reliving forever. From candid cake-cutting smiles and kids' playful moments to grand surprise parties and family gatherings, our team captures the true joy, colors, and energy of your celebration in stunning 4K clarity. Want us to capture your upcoming birthday celebration? Book your dates with us today! Contact us for custom birthday photo and cinematic video packages."
+•	Make "Book your dates with us today!" a clickable gold link that smoothly scrolls to the booking section.
+Technical Notes:
+•	Ensure the multi-column scrapbook collage adapts cleanly into a responsive grid on mobile screens and uses smooth 60fps CSS transitions.
+Wedding section –
+Create a dark-themed luxury "Wedding" section for the photography portfolio website ("Mismaul Photography" / "Vision Studio"), seamlessly matching the dark espresso/black background (#120e0a) and warm gold/amber accents (#d4a348) of the Hero section.
+1. Section Title Bar:
+•	Top header with a subtle gold pill badge ("ETERNAL LOVE STORIES") and a bold title "Wedding" in white and warm gold (#d4a348) with a sleek gold accent underline.
+2. Featured Wedding Video & Details Row (Reversed Split Layout):
+•	Left Column (Video Title, Metadata & 100-Word Caption):
+o	Video Title in bold white/gold (e.g., "Royal Indian Wedding — Cinematic 4K Film").
+o	Metadata Pills: Clean badges displaying Video Quality ("4K Ultra HD 60fps"), Likes count (e.g., "18.2K Likes"), and Views count (e.g., "120K Views").
+o	Caption (~100 Words): Write an emotional, cinematic ~100-word description capturing the royal rituals, bridal elegance, heartfelt vows, vibrant colors, and timeless storytelling of the wedding day.
+•	Right Column (Video Player & YouTube Hover Card):
+o	Embed a sleek 16:9 featured 4K wedding film player with rounded corners (16px) and a glowing gold border.
+o	Directly below the video, place a stylish YouTube channel link bar with the official YouTube icon.
+o	Interactive Hover Card: When hovering over this YouTube link, smoothly pop up a floating preview card displaying the YouTube logo, channel name "Anand Edition", and channel details (e.g., "4K Cinematic Wedding Films, Pre-Weddings & Visual Storytelling • Subscribe for Latest Edits").
+Book now section _ 
+ Create a dark-themed luxury "Book Now" section (with id="book-now") for the photography portfolio website ("Mismaul Photography" / "Vision Studio"), matching the dark espresso/black background (#120e0a) and warm gold/amber accents (#d4a348) of the Hero section.
+1. Section Title Bar (With Glow Light Effect):
+•	Top centered pill badge: "RESERVE YOUR DATES" with a subtle gold border.
+•	Main Title: "Book" in bold white and "Now" in bold warm gold (#d4a348), enhanced with a continuous animated golden-pink ambient glow light effect (text-shadow and soft radial backlight aura).
+•	Subtitle: "Choose your event below to book instantly on WhatsApp, or connect directly with our customer support."
+2. Photo-Based Event Cards Grid (Minimum 10 Events with Multi-Color Glow & Continuous Pink Border Animation):
+•	Display a responsive grid (5 columns on desktop, 2–3 on tablet, 2 on mobile) of 10+ photo-based event booking cards, each showing a relevant high-quality thumbnail photo with a dark gradient overlay, event title, and a clickable "Book Event" button:
+1.	Wedding Shoot (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Wedding%20Shoot](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Wedding%20Shoot))
+2.	Pre-Wedding Shoot (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Pre-Wedding%20Shoot](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Pre-Wedding%20Shoot))
+3.	Birthday Event (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Birthday%20Event](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Birthday%20Event))
+4.	Cinematic 4K Video (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Cinematic%204K%20Video](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Cinematic%204K%20Video))
+5.	Haldi Ceremony (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Haldi%20Ceremony](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Haldi%20Ceremony))
+6.	Mehendi & Sangeet (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Mehendi%20%26%20Sangeet](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Mehendi%20%26%20Sangeet))
+7.	Grand Reception (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Grand%20Reception](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Grand%20Reception))
+8.	Anniversary Celebration (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Anniversary%20Celebration](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Anniversary%20Celebration))
+9.	Maternity & Baby Shoot (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Maternity%20%26%20Baby%20Shoot](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Maternity%20%26%20Baby%20Shoot))
+10.	Engagement / Ring Ceremony (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Engagement%20Ceremony](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Engagement%20Ceremony))
+11.	Corporate & Special Events (Links to: [https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Corporate%20%26%20Special%20Events](https://wa.me/919329813265?text=Hii%2C%20I%20want%20to%20book%20for%20Corporate%20%26%20Special%20Events))
+•	Continuous Multi-Color Glow & Animated Pink Border (All Time):
+o	Every photo event card and its button must feature a continuous, always-on animated neon-pink & rose-gold running border (@keyframes conic-gradient / glowing pink border pulse) combined with a multi-color ambient outer glow (cycling smoothly between pink, gold, cyan, and purple box-shadow glow).
+o	On hover, the card zooms smoothly (scale(1.06)) and brightens the pink-and-gold border glow.
+3. Direct WhatsApp & Customer Support Action Bar (Bottom Row):
+•	Below the 10+ event photo cards, display a centered row of prominent action buttons with continuous multi-color glow and animated pink borders:
+o	Primary WhatsApp Quick Chat Button: Icon + "Chat on WhatsApp (Book Now)" — clicking redirects directly to [https://wa.me/919329813265?text=Hii](https://wa.me/919329813265?text=Hii) (opens WhatsApp with pre-filled "Hii" message).
+o	Customer Support Call Button: Phone icon + "Customer Support: +91 9329813265" — clicking triggers direct phone dialer via tel:+919329813265.
+o	Custom Package Inquiry Button: Sparkle icon + "Get Custom Package Quote" — clicking redirects to [https://wa.me/919329813265?text=Hii%2C%20please%20share%20your%20photography%20and%20video%20packages](https://wa.me/919329813265?text=Hii%2C%20please%20share%20your%20photography%20and%20video%20packages).
+Technical Requirements:
+•	Ensure all CSS border animations (@property or pseudo-element rotating conic-gradient borders in hot pink #ff2a85 / #ff6ec7) and multi-color glow effects run smoothly at 60fps across mobile, tablet, and desktop.
+
+Contact us section -- 
+Copy-Paste Prompt:
+Create a modern, dark-themed luxury "Contact Us" section (with id="contact-us") for the photography portfolio website ("Mismaul Photography" / "Vision Studio"), matching the dark espresso/black background (#120e0a) and warm gold/amber accents (#d4a348) of the Hero section, structured after the uploaded clean contact layout.
+1. Top Section Layout (3-Column Split with Flanking Support Illustrations):
+•	Left Flanking Side: Display a stylish, glowing golden-cyan line-art / 3D-style illustration of a Customer Support Desk with a Computer Monitor & Studio Microphone (representing online booking & live assistance), with a subtle floating pulse animation.
+•	Center Main Contact Form (Matching Reference Design):
+o	Heading: "Contact" in bold white and "Us" in bold warm gold (#d4a348) (42px–48px bold).
+o	Subheading: "Any questions or remarks? Just write us a message!" in soft cream/grey text.
+o	2-Column Pill Input Row:
+	Left Field: Label "Email" above a rounded pill input (border-radius: 9999px) with placeholder "Enter a valid email address".
+	Right Field: Label "Name" above a rounded pill input (border-radius: 9999px) with placeholder "Enter your Name".
+	(Optional below) A clean pill-shaped message/event input field for quick notes.
+o	Full-Width Pill Submit Button: A wide, rounded pill button (border-radius: 9999px) filled with warm gold (#d4a348) and dark bold text "SUBMIT", featuring a smooth hover glow and subtle confirmation toast on submit.
+•	Right Flanking Side: Display a matching symmetric illustration of a Customer Support Specialist Headset with Mic & Computer Screen (representing 24/7 client support), balanced cleanly with the left side.
+2. Bottom 3-Column Overlapping Info Card Strip (Matching Reference Layout):
+•	Below the form, create a wide dark-gold glassmorphic container card (#1b150f with a subtle gold border and a warm gold accent bottom bar) featuring 3 columns, where each column has a large circular glowing gold badge (72px) overlapping the top edge of the card:
+o	Column 1 — ABOUT STUDIO:
+	Top overlapping circular gold icon: Camera / Studio icon.
+	Bold Heading: "ABOUT STUDIO"
+	Details: "Mismaul Photography & Vision Studio" / "4K Wedding, Pre-Wedding & Cinematic Films"
+o	Column 2 — PHONE & WHATSAPP SUPPORT:
+	Top overlapping circular gold icon: Phone / Headset icon.
+	Bold Heading: "PHONE (SUPPORT)"
+	Details: Clickable links for +91 9329813265 (tel:+919329813265) and WhatsApp: +91 9329813265 ([https://wa.me/919329813265?text=Hii](https://wa.me/919329813265?text=Hii))
+o	Column 3 — OUR STUDIO LOCATION:
+	Top overlapping circular gold icon: Map Pin icon.
+	Bold Heading: "OUR STUDIO LOCATION"
+	Details: "Vision Studio / Mismaul Photography" / "Available for Destination & Local Shoots Across India"
+Technical & Responsive Notes:
+•	On desktop, keep the Computer & Mic support illustrations neatly framing the left and right sides of the central form; on mobile/tablet, stack the form cleanly on top and place the 3 overlapping info cards vertically with proper spacing so the circular icons never clip.
+•	Ensure smooth 60fps hover animations and clean HTML/CSS/JS (or React + Tailwind CSS).
+
+
+ Footer section _ 
+Create a modern, dark-themed luxury Footer section for "Anand Photography", modeled identically after the uploaded footer layout (rounded top container border-radius: 28px, subtle dark grid background pattern, and bottom inset rounded copyright bar) while seamlessly matching the website's dark espresso/navy-black (#0b0e17 / #120e0a) and warm gold (#d4a348) color palette.
+1. Main Footer Container (Top Rounded Box with Subtle Grid Pattern):
+•	Add a faint, low-opacity architectural grid line texture across the dark footer background (rgba(212, 163, 72, 0.05)) with a couple of subtle glowing accent dots, matching the reference layout. 
+•	Left Brand Column (40% width):
+o	Brand Logo: Stylish bold typography logo reading "Anand Photography" (with a minimalist camera aperture/lens icon accent in warm gold #d4a348 and crisp white text). 
+o	Short Studio Description: "Anand Photography captures weddings, pre-weddings, and celebrations with timeless 4K cinematic storytelling for couples and families everywhere."
+o	Circular Social Media Icons Row: 5 clean circular white/gold buttons (36px) for Instagram, YouTube (Anand Edition), Facebook, WhatsApp (+91 9329813265), and Twitter/X. 
+o	Review / Rating Badges Below: Small muted label "See our glowing reviews on" followed by clean white monochrome badges for Google Reviews (5.0 ★) and WedMeGood / Justdial. 
+•	Right Navigation Columns (60% width — 3 Clean Columns):
+o	Column 1 — Services:
+	Wedding Shoot
+	Pre-Wedding Shoot
+	Cinematic 4K Video
+	Haldi & Reception
+	Birthday & Events
+	Anniversary Shoot
+o	Column 2 — Studio:
+	Home
+	Latest Work
+	About Us
+	Client Stories
+	Book Now (#book-now)
+	Contact Us (#contact-us)
+o	Column 3 — Resources:
+	Anand Edition (YouTube)
+	Custom Packages
+	Wedding Guide
+	FAQ
+	Shoot Availability
+	Customer Support (+91 9329813265)
+o	(Style all column headers in muted grey/gold and links in crisp white with a smooth gold hover transition.) 
+2. Center Scroll Indicator & Bottom Inset Rounded Copyright Bar:
+•	Above the bottom bar, place a subtle centered downward chevron arrow (⌄) in white/gold.
+•	Bottom Inset Rounded Container (border-radius: 16px, slightly lighter dark shade #141824 / #1a1510):
+o	Left Side: "Copyright © 2026 Anand Photography. All Rights Reserved." in muted grey text.
+o	Right Side: Clean horizontal links for "Privacy Policy", "Terms of Service", and "Booking Policy" in crisp white.
+Technical Requirements:
+•	Ensure the 4-column desktop layout stacks cleanly into a responsive 2-column / 1-column layout on tablet and mobile screens with smooth hover states.
